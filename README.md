@@ -7,15 +7,11 @@ Home: https://github.com/python-rapidjson/python-rapidjson
 
 Package license: MIT
 
-Summary: Python wrapper around rapidjson
+Summary: Python bindings for the RapidJSON C++ library
 
 Development: https://github.com/python-rapidjson/python-rapidjson
 
-Documentation: https://python-rapidjson.readthedocs.io
-
-Python wrapper around RapidJSON. RapidJSON is an extremely fast C++ json serialization library.
-We do not support legacy python versions, you will need to upgrade to Python 3 to use this library.
-
+Documentation: https://python-rapidjson.readthedocs.io/
 
 Current build status
 ====================
